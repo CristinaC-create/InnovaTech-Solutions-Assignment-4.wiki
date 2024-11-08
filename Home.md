@@ -1,18 +1,19 @@
 
 **Welcome to InnovaTech Solutions**
-**Where Technology and Innovation Unite*
+
+*Where Technology and Innovation Unite*
 
 We at InnovaTech Solutions, are a forward-thinking software company dedicated to empowering businesses with cutting-edge digital solutions. At InnovaTech, 
-We specialize in creating tailored applications, seamless integrations, and robust systems that drive growth and efficiency for organizations of all sizes.
+we specialize in creating tailored applications, seamless integrations, and robust systems that drive growth and efficiency for organizations of all sizes.
 
-Our team of skilled developers, designers, and engineers is passionate about turning complex challenges into streamlined, user-friendly solutions. By combining technical expertise with a 
+Our team of skilled developers, designers, and engineers are passionate about turning complex challenges into streamlined, user-friendly solutions. By combining technical expertise with a 
 commitment to excellence, we help our clients stay competitive in a rapidly evolving digital world. With InnovaTech Solutions as your partner, you can expect modern, scalable technology solutions 
 that drive success and prepare your business for the future.
 
 Let’s build something extraordinary together.
 
 
-At InnovaTech Solutions, we have chosen to license our projects under the Apache 2.0 License.This license not only enables us to support a thriving open-source ecosystem but also helps us protect intellectual 
+At InnovaTech Solutions, we have chosen to license our projects under the Apache 2.0 License. This license enables us to support a thriving open-source ecosystem but also helps us protect intellectual 
 property and reduce potential legal risks through its clear, straightforward terms and patent protections. By choosing the Apache 2.0 License, we empower developers to innovate confidently, knowing they have 
 the permissions they need to drive their own ideas forward while 
 contributing to a shared future of technological advancement.

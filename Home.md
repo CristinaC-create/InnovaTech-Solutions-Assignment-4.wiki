@@ -18,7 +18,7 @@ property and reduce potential legal risks through its clear, straightforward ter
 the permissions they need to drive their own ideas forward while 
 contributing to a shared future of technological advancement.
 
-*Here are some key reasons to consider using the Apache 2.0*:
+***Here are some key reasons to consider using the Apache 2.0***:
 
 1. **Freedom to Use, Modify, and Distribute:**<br>
    Apache 2.0 allows users to freely use, modify, and distribute the software, even for 
